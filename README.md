@@ -1,0 +1,1 @@
+# Identificar-o-problema-de-ilumina-o-da-sala.
